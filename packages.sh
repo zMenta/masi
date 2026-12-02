@@ -33,6 +33,7 @@ install_list=(
 	ueberzugpp # Image support in terminal (using for Alacritty)
 	xf86-input-wacom # Wacom tablet driver
 	brightnessctl # Screen backlight manager
+	xorg-xset # User preference utility for X
 
 	#############
 	# GTK Theme	#
